@@ -3,12 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chính sách quyền riêng tư — Chùa Online</title>
+  <title>Chính sách quyền riêng tư — Đi Chùa Online</title>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
+<!--
+  Chính sách riêng tư của Đi Chùa Online (com.moonchun.chuaonline), đăng ở repo công khai moonchunstudio/privacy
+  → https://moonchunstudio.github.io/privacy/chuaonline/
+  Khớp 3 nơi: trang này = Data safety (docs/apps/chuaonline/v2/08-release.md mục 3) = hành vi thật của app
+  (manifest release đã merge, appKit { firebase(); contact(); reminders(); billing() },
+  data/room/FirebaseTempleRoom.kt, data/arena/FirebaseArena.kt, firebase/database.rules.json).
+  Sửa trang này TRƯỚC khi phát hành bản thay đổi cách dùng dữ liệu.
+-->
 <body>
 <main>
-  <h1>Chùa Online</h1>
+  <h1>Đi Chùa Online</h1>
   <p class="muted">Ứng dụng Android <code>com.moonchun.chuaonline</code></p>
   <nav class="lang-switch">
     <a href="#vi">Tiếng Việt</a>
@@ -18,33 +26,39 @@
   <!-- ===================== TIẾNG VIỆT ===================== -->
   <section id="vi" lang="vi">
     <h2>Chính sách quyền riêng tư</h2>
-    <p class="muted">Có hiệu lực từ ngày 02/11/2026 · Áp dụng cho phiên bản 1.0</p>
+    <p class="muted">Có hiệu lực từ ngày 14/12/2026 · Áp dụng cho phiên bản 2.0</p>
 
-    <p>Chính sách này giải thích ứng dụng <strong>Chùa Online</strong>, do Moonchun Studio phát triển, xử lý dữ liệu của bạn như thế nào. Tóm tắt: <strong>không cần đăng ký, không quảng cáo, không bán dữ liệu</strong>. Để mọi người cùng vào chánh điện chung, ứng dụng gửi lên máy chủ một mã ẩn danh, pháp danh và hình bạn chọn từ danh sách có sẵn, cùng các việc bạn làm trong chánh điện. Lời nguyện riêng và nhật ký tu tập chỉ ở trên điện thoại của bạn.</p>
+    <p>Chính sách này giải thích ứng dụng <strong>Đi Chùa Online</strong>, do Moonchun Studio phát triển, xử lý dữ liệu của bạn như thế nào. Tóm tắt: <strong>không cần đăng ký, không quảng cáo, không bán dữ liệu</strong>. Để mọi người cùng vào chánh điện chung, ứng dụng gửi lên máy chủ một mã ẩn danh, pháp danh (chọn từ danh sách, hoặc tên bạn tự đặt nếu có Plus), hình bạn chọn, cùng các việc bạn làm trong chánh điện. Nếu bạn chơi Đàm đạo, ứng dụng gửi thêm câu trả lời và điểm của bạn. Lời nguyện riêng, nhật ký và ngày tu tập chỉ ở trên điện thoại của bạn.</p>
 
     <h3>1. Dữ liệu chỉ lưu trên điện thoại</h3>
     <p>Những thông tin sau nằm trong bộ nhớ riêng của ứng dụng trên máy bạn và <strong>không được gửi đi đâu</strong>:</p>
     <ul>
       <li><strong>Lời nguyện riêng</strong> bạn viết khi thắp hương.</li>
-      <li>Nhật ký tu tập: số nén nhang, số chuỗi hạt, bài kinh đã đọc, chuỗi ngày.</li>
-      <li>Cài đặt: giờ nhắc lễ, âm thanh, nhạc nền, rung, giảm hiệu ứng, câu niệm, số hạt đang đếm, những người bạn đã ẩn, số lần bạn đã ủng hộ.</li>
+      <li>Nhật ký tu tập: số nén nhang, số lần lễ lạy, số chuỗi hạt, bài kinh đã đọc, thời gian tĩnh tâm, chuỗi ngày và <strong>số ngày tu tập</strong> (dùng để mở các chùa trên bản đồ hành hương).</li>
+      <li>Cài đặt: giờ nhắc lễ, âm thanh, nhạc nền, rung, giảm hiệu ứng, câu niệm, số hạt đang đếm, những người bạn đã ẩn, số lần bạn đã ủng hộ, tùy biến bàn thờ, bản phối âm thanh, quẻ đã xin và số lượt quẻ.</li>
     </ul>
 
     <h3>2. Chánh điện chung (Google Firebase)</h3>
     <p>Chánh điện chung chạy trên <strong>Firebase Realtime Database</strong> và <strong>Firebase Authentication</strong> của Google (máy chủ cơ sở dữ liệu đặt tại Singapore). Khi bạn mở ứng dụng, Firebase tạo cho bạn một <strong>tài khoản ẩn danh</strong>: không có email, số điện thoại hay mật khẩu. Ứng dụng gửi lên:</p>
     <ul>
       <li>Mã ẩn danh của tài khoản đó.</li>
-      <li>Pháp danh và hình đại diện bạn chọn — chỉ là số thứ tự trong danh sách có sẵn của ứng dụng, không phải tên thật.</li>
-      <li>Khi bạn ở trong chánh điện: chỗ ngồi, thời điểm vào, và các việc bạn làm (vào, ra, thắp hương, dâng hoa, lễ lạy, gửi lời nguyện mẫu). Những người khác trong chánh điện thấy các thông tin này cùng pháp danh và hình của bạn.</li>
+      <li>Pháp danh và hình đại diện bạn chọn. Thường chỉ là số thứ tự trong danh sách có sẵn; người có Plus có thể <strong>tự đặt pháp danh</strong> (2–24 chữ cái, có bộ lọc từ không phù hợp). Tên tự đặt được lưu trên máy chủ và <strong>mọi người trong phòng đều thấy</strong>, nên đừng dùng tên thật hay thông tin liên lạc.</li>
+      <li>Khi bạn ở trong chánh điện: chỗ ngồi, thời điểm vào, và các việc bạn làm (vào, ra, thắp hương, dâng hoa, lễ lạy, gửi lời nguyện mẫu). Những người khác trong chánh điện thấy các thông tin này cùng pháp danh và hình của bạn. Các không gian chùa trên bản đồ hành hương hoạt động theo cùng cách.</li>
       <li>Thời điểm hành động gần nhất (để giới hạn mỗi 30 giây một lần) và các bộ đếm chung (số người đang ở chánh điện, số nén nhang trong ngày).</li>
     </ul>
-    <p>Ứng dụng <strong>không có ô nhập chữ tự do</strong> trong chánh điện và không có tin nhắn riêng: lời nguyện gửi đi luôn là câu chọn từ danh sách. Chỗ ngồi của bạn bị xoá khi bạn rời chánh điện hoặc mất kết nối; các dòng hoạt động cũ trong chánh điện được xoá dần sau khoảng 24 giờ. Xem <a href="https://policies.google.com/privacy">chính sách quyền riêng tư của Google</a>.</p>
+    <p>Ngoài pháp danh tự đặt, ứng dụng <strong>không có ô nhập chữ tự do</strong> trong chánh điện và không có tin nhắn riêng: lời nguyện gửi đi luôn là câu chọn từ danh sách. Chỗ ngồi của bạn bị xoá khi bạn rời chánh điện hoặc mất kết nối; các dòng hoạt động cũ trong chánh điện được xoá dần sau khoảng 24 giờ. Xem <a href="https://policies.google.com/privacy">chính sách quyền riêng tư của Google</a>.</p>
+
+    <h3>2b. Đàm đạo (Google Firebase) — chưa mở</h3>
+    <p>Tính năng này đang khoá trong phiên bản 2.0; phần sau áp dụng khi được mở. Khi bạn vào phòng chờ hoặc đấu Đàm đạo, ứng dụng dùng cùng tài khoản ẩn danh ở trên và gửi lên Firebase Realtime Database và <strong>Cloud Functions</strong> (máy chủ tại Singapore): pháp danh và hình bạn chọn (số thứ tự trong danh sách), thời điểm vào phòng chờ, câu trả lời bạn chọn cho từng câu hỏi và thời điểm trả lời, việc bạn còn kết nối trong trận, và các câu hỏi bạn bấm "Báo câu hỏi sai". Máy chủ tính điểm, lưu tổng điểm tuần, tháng và tất cả của bạn, và đưa 50 người điểm cao nhất lên <strong>bảng xếp hạng</strong> mà người chơi khác xem được (pháp danh, hình và điểm). Không có ô nhập chữ hay tin nhắn giữa người chơi. Trận luyện tập với máy chạy trên điện thoại; ứng dụng chỉ hỏi máy chủ đáp án của 10 câu sau khi trận kết thúc. Các trận đã kết thúc được xoá khỏi máy chủ sau khoảng 24 giờ.</p>
 
     <h3>3. Báo cáo sự cố và thống kê sử dụng (Firebase)</h3>
-    <p>Để sửa lỗi và hiểu cách dùng ứng dụng, ứng dụng dùng <strong>Firebase Crashlytics</strong> (nhật ký sự cố: loại máy, phiên bản Android, thông tin lỗi), <strong>Firebase Analytics</strong> (tên màn hình, tên chức năng đã dùng như thắp hương hay ủng hộ, mã cài đặt ngẫu nhiên của ứng dụng) và <strong>Remote Config</strong> (tải thông số cấu hình, ví dụ số người tối đa trong chánh điện). Ứng dụng <strong>không thu Mã quảng cáo (Advertising ID)</strong> và không gửi lời nguyện riêng hay nhật ký của bạn.</p>
+    <p>Để sửa lỗi và hiểu cách dùng ứng dụng, ứng dụng dùng <strong>Firebase Crashlytics</strong> (nhật ký sự cố: loại máy, phiên bản Android, thông tin lỗi), <strong>Firebase Analytics</strong> (tên màn hình, tên chức năng đã dùng như thắp hương hay ủng hộ, mã cài đặt ngẫu nhiên của ứng dụng) và <strong>Remote Config</strong> (tải thông số cấu hình, ví dụ số người tối đa trong chánh điện). Ứng dụng không gửi lời nguyện riêng hay nhật ký của bạn. Ứng dụng đọc giờ của máy chủ Firebase để tính ngày tu tập đúng, không gửi gì thêm cho việc này.</p>
 
-    <h3>4. Ủng hộ nhà phát triển (Google Play)</h3>
-    <p>Bạn có thể tự nguyện ủng hộ nhà phát triển bằng mua hàng trong ứng dụng. Giao dịch do Google Play xử lý; chúng tôi không nhận số thẻ hay thông tin thanh toán của bạn, chỉ biết giao dịch đã thành công. Khoản ủng hộ không mở thêm tính năng và không hiện với người khác trong chánh điện.</p>
+    <h3>4. Đi Chùa Online Plus và ủng hộ nhà phát triển (Google Play)</h3>
+    <p>Bạn có thể mua <strong>Đi Chùa Online Plus</strong> (mua một lần: mở các chùa bậc 3–8 theo ngày tu tập, xin quẻ mỗi ngày, tùy biến bàn thờ, phối âm thanh thiền, nhật ký nâng cao, tự đặt pháp danh) hoặc tự nguyện ủng hộ nhà phát triển bằng mua hàng trong ứng dụng. Giao dịch do Google Play xử lý; chúng tôi không nhận số thẻ hay thông tin thanh toán của bạn, chỉ biết giao dịch đã thành công. Khoản ủng hộ không mở thêm tính năng; việc mua Plus hay ủng hộ không hiện với người khác.</p>
+
+    <h3>4b. Liên hệ từ trong app</h3>
+    <p>Màn Liên hệ mở ứng dụng email của bạn với nội dung bạn đã viết. Ứng dụng không tự gửi gì; chúng tôi chỉ nhận thư khi bạn bấm gửi trong ứng dụng email.</p>
 
     <h3>5. Chia sẻ ảnh</h3>
     <p>Khi bạn bấm "Chia sẻ" trong chánh điện, ứng dụng tạo ảnh ngay trên máy (cảnh chánh điện kèm lời chúc, không có tên người hay lời nguyện riêng) và chỉ gửi tới ứng dụng bạn chọn. Ảnh tạm nằm trong bộ nhớ đệm của ứng dụng và ảnh cũ hơn 24 giờ được xoá ở lần chia sẻ tiếp theo. Ứng dụng không cần quyền truy cập ảnh hay bộ nhớ của bạn.</p>
@@ -52,24 +66,24 @@
     <h3>6. Dữ liệu chúng tôi không thu thập</h3>
     <ul>
       <li>Không thu tên thật, email, số điện thoại, danh bạ, vị trí, ảnh, micro hay camera.</li>
-      <li>Không hiển thị quảng cáo và không dùng Mã quảng cáo.</li>
+      <li>Không thu Mã quảng cáo (Advertising ID), không hiển thị quảng cáo.</li>
       <li>Không bán và không chia sẻ dữ liệu cá nhân cho bên thứ ba để quảng cáo.</li>
     </ul>
 
     <h3>7. Quyền ứng dụng sử dụng</h3>
     <table>
       <tr><th>Quyền</th><th>Mục đích</th></tr>
-      <tr><td>Internet, trạng thái mạng</td><td>Kết nối chánh điện chung; báo khi mất mạng</td></tr>
-      <tr><td>Hiển thị thông báo</td><td>Nhắc mùng 1, rằm, ngày vía — chỉ hỏi khi bạn bật nhắc lễ</td></tr>
+      <tr><td>Internet, trạng thái mạng</td><td>Kết nối chánh điện chung, Đàm đạo; báo khi mất mạng</td></tr>
+      <tr><td>Hiển thị thông báo</td><td>Nhắc mùng 1, rằm, ngày vía và nhắc thời khoá buổi tối — chỉ hỏi khi bạn bật nhắc</td></tr>
       <tr><td>Báo thức chính xác, chạy khi khởi động máy</td><td>Nhắc đúng giờ bạn chọn và đặt lại lời nhắc sau khi máy khởi động lại</td></tr>
       <tr><td>Giữ máy thức (WAKE_LOCK)</td><td>Do Firebase dùng để gửi dữ liệu thống kê, báo lỗi</td></tr>
-      <tr><td>Thanh toán Google Play (BILLING), giới thiệu cài đặt (Install Referrer)</td><td>Ủng hộ nhà phát triển; Google Play cho biết nguồn cài đặt ứng dụng</td></tr>
+      <tr><td>Thanh toán Google Play (BILLING), giới thiệu cài đặt (Install Referrer)</td><td>Mua Plus và ủng hộ nhà phát triển; Google Play cho biết nguồn cài đặt ứng dụng</td></tr>
     </table>
 
     <h3>8. Xoá dữ liệu</h3>
     <ul>
-      <li>Trong ứng dụng: <strong>Cài đặt → Xoá dữ liệu của tôi</strong>. Ứng dụng xoá dữ liệu trên máy (nhật ký, lời nguyện riêng, cài đặt), xoá hồ sơ và mốc thời gian hành động của bạn trên máy chủ, rồi <strong>xoá tài khoản ẩn danh</strong>. Các dòng hoạt động cũ trong chánh điện (gắn với mã ẩn danh đã xoá) tự hết hạn sau khoảng 24 giờ.</li>
-      <li>Gỡ cài đặt ứng dụng, hoặc Cài đặt điện thoại → Ứng dụng → Chùa Online → Bộ nhớ → Xoá dữ liệu, sẽ xoá dữ liệu trên máy; dữ liệu trên máy chủ chỉ còn mã ẩn danh không gắn với bạn.</li>
+      <li>Trong ứng dụng: <strong>Cài đặt → Xoá dữ liệu của tôi</strong>. Ứng dụng xoá dữ liệu trên máy (nhật ký, lời nguyện riêng, cài đặt), xoá hồ sơ, mốc thời gian hành động và điểm Đàm đạo của bạn trên máy chủ, rồi <strong>xoá tài khoản ẩn danh</strong>. Dòng của bạn trên bảng xếp hạng (pháp danh, hình, điểm) không còn gắn với tài khoản nào; bảng tuần và tháng tự làm mới. Các dòng hoạt động cũ trong chánh điện (gắn với mã ẩn danh đã xoá) tự hết hạn sau khoảng 24 giờ.</li>
+      <li>Gỡ cài đặt ứng dụng, hoặc Cài đặt điện thoại → Ứng dụng → Đi Chùa Online → Bộ nhớ → Xoá dữ liệu, sẽ xoá dữ liệu trên máy; dữ liệu trên máy chủ chỉ còn mã ẩn danh không gắn với bạn.</li>
       <li>Muốn được hỗ trợ xoá, liên hệ theo mục 11.</li>
     </ul>
 
@@ -77,7 +91,7 @@
     <p>Ứng dụng dành cho người từ 13 tuổi trở lên, không nhắm tới trẻ em và không cố ý thu thập dữ liệu cá nhân của trẻ em.</p>
 
     <h3>10. Thay đổi chính sách</h3>
-    <p>Nếu phiên bản sau thay đổi cách xử lý dữ liệu (ví dụ thêm quảng cáo hay tính năng mới gửi dữ liệu lên máy chủ), chúng tôi cập nhật trang này trước khi phát hành phiên bản đó và ghi rõ ngày hiệu lực mới.</p>
+    <p>Nếu phiên bản sau thay đổi cách xử lý dữ liệu (ví dụ tính năng mới gửi dữ liệu lên máy chủ), chúng tôi cập nhật trang này trước khi phát hành phiên bản đó và ghi rõ ngày hiệu lực mới.</p>
 
     <h3>11. Liên hệ</h3>
     <p>Email: <a href="mailto:moonchun.support@gmail.com">moonchun.support@gmail.com</a></p>
@@ -89,33 +103,39 @@
   <!-- ===================== ENGLISH ===================== -->
   <section id="en" lang="en">
     <h2>Privacy Policy</h2>
-    <p class="muted">Effective 2 November 2026 · Applies to version 1.0</p>
+    <p class="muted">Effective 14 December 2026 · Applies to version 2.0</p>
 
-    <p>This policy explains how <strong>Chùa Online</strong>, developed by Moonchun Studio, handles your data. In short: <strong>no sign-up, no ads, no selling of data</strong>. So that everyone can share one shrine hall, the app sends a server an anonymous ID, the dharma name and picture you pick from a fixed list, and what you do in the hall. Your private prayers and practice journal stay on your phone.</p>
+    <p>This policy explains how <strong>Đi Chùa Online</strong>, developed by Moonchun Studio, handles your data. In short: <strong>no sign-up, no ads and no selling of data</strong>. So that everyone can share one shrine hall, the app sends a server an anonymous ID, your dharma name (picked from a list, or one you write yourself with Plus), the picture you pick, and what you do in the hall. If you play the Dharma quiz, the app also sends your answers and score. Your private prayers, journal and practice days stay on your phone.</p>
 
     <h3>1. Data stored only on your phone</h3>
     <p>The following is kept in the app's private storage on your device and is <strong>never sent anywhere</strong>:</p>
     <ul>
       <li><strong>Private prayers</strong> you write when lighting incense.</li>
-      <li>Practice journal: incense sticks, mala rounds, sutras read, days in a row.</li>
-      <li>Settings: reminder time, sounds, background music, vibration, reduced motion, chant, current bead count, people you have hidden, how many times you have supported the app.</li>
+      <li>Practice journal: incense sticks, bows, mala rounds, sutras read, meditation time, days in a row and your <strong>practice days</strong> (used to open temples on the pilgrimage map).</li>
+      <li>Settings: reminder time, sounds, background music, vibration, reduced motion, chant, current bead count, people you have hidden, how many times you have supported the app, altar appearance, sound mixes, fortunes drawn and draws used.</li>
     </ul>
 
     <h3>2. Shared shrine hall (Google Firebase)</h3>
     <p>The shared hall runs on Google's <strong>Firebase Realtime Database</strong> and <strong>Firebase Authentication</strong> (database servers in Singapore). When you open the app, Firebase creates an <strong>anonymous account</strong> for you: no email, phone number or password. The app sends:</p>
     <ul>
       <li>That account's anonymous ID.</li>
-      <li>The dharma name and picture you chose — only their position in the app's fixed list, not your real name.</li>
-      <li>While you are in the hall: your seat, when you entered, and what you do (enter, leave, light incense, offer a lotus, bow, send a preset prayer). Other people in the hall see these together with your dharma name and picture.</li>
+      <li>The dharma name and picture you chose. Normally these are only positions in a fixed list; Plus owners can <strong>write their own dharma name</strong> (2–24 letters, filtered for inappropriate words). A custom name is stored on the server and <strong>visible to everyone in the hall</strong>, so do not use your real name or contact details.</li>
+      <li>While you are in the hall: your seat, when you entered, and what you do (enter, leave, light incense, offer a lotus, bow, send a preset prayer). Other people in the hall see these together with your dharma name and picture. The temple rooms on the pilgrimage map work the same way.</li>
       <li>The time of your last action (to allow one action every 30 seconds) and shared counters (people in the hall, incense sticks today).</li>
     </ul>
-    <p>There is <strong>no free text</strong> in the hall and no private messaging: prayers are always picked from a list. Your seat is removed when you leave the hall or lose the connection; old activity lines in the hall are removed after about 24 hours. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+    <p>Apart from a custom dharma name, there is <strong>no free text</strong> in the hall and no private messaging: prayers are always picked from a list. Your seat is removed when you leave the hall or lose the connection; old activity lines in the hall are removed after about 24 hours. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+    <h3>2b. Dharma quiz (Google Firebase) — not open yet</h3>
+    <p>This feature is locked in version 2.0; the following applies once it opens. When you enter the lobby or play the Dharma quiz, the app uses the same anonymous account and sends to Firebase Realtime Database and <strong>Cloud Functions</strong> (servers in Singapore): your chosen dharma name and picture (list positions), when you joined the lobby, the answer you chose for each question and when, whether you are still connected during a match, and the questions you report as wrong. The server computes scores, keeps your weekly, monthly and all-time totals, and lists the top 50 players on a <strong>leaderboard</strong> other players can see (dharma name, picture and points). There is no free text or messaging between players. Practice matches against the computer run on your phone; the app asks the server for the 10 answers only after the match ends. Finished matches are removed from the server after about 24 hours.</p>
 
     <h3>3. Crash reports and usage statistics (Firebase)</h3>
-    <p>To fix bugs and understand how the app is used, it uses <strong>Firebase Crashlytics</strong> (crash logs: device model, Android version, error details), <strong>Firebase Analytics</strong> (screen names, features used such as lighting incense or supporting the app, a random app-instance ID) and <strong>Remote Config</strong> (downloads configuration values, such as the maximum number of people in the hall). The app <strong>does not collect the Advertising ID</strong> and never sends your private prayers or journal.</p>
+    <p>To fix bugs and understand how the app is used, it uses <strong>Firebase Crashlytics</strong> (crash logs: device model, Android version, error details), <strong>Firebase Analytics</strong> (screen names, features used such as lighting incense or supporting the app, a random app-instance ID) and <strong>Remote Config</strong> (downloads configuration values, such as the maximum number of people in the hall). The app never sends your private prayers or journal. It reads the Firebase server time to count practice days correctly and sends nothing extra for that.</p>
 
-    <h3>4. Supporting the developer (Google Play)</h3>
-    <p>You can choose to support the developer with an in-app purchase. Payments are handled by Google Play; we never receive your card number or payment details, only that the purchase succeeded. A tip unlocks nothing and is never shown to others in the hall.</p>
+    <h3>4. Đi Chùa Online Plus and supporting the developer (Google Play)</h3>
+    <p>You can buy <strong>Đi Chùa Online Plus</strong> (one-time: opens temples of tiers 3–8 as your practice days add up, daily fortunes, altar customisation, meditation sound mixes, a longer journal and a custom dharma name) or choose to support the developer with an in-app purchase. Payments are handled by Google Play; we never receive your card number or payment details, only that the purchase succeeded. A tip unlocks nothing; buying Plus or tipping is never shown to others.</p>
+
+    <h3>4b. Contacting us from the app</h3>
+    <p>The Contact screen opens your email app with what you wrote. The app sends nothing by itself; we receive the message only when you send it from your email app.</p>
 
     <h3>5. Sharing a picture</h3>
     <p>When you tap "Share" in the hall, the app creates the picture on your phone (the hall with a wish, without anyone's name or your private prayers) and sends it only to the app you choose. The temporary image stays in the app's cache, and images older than 24 hours are deleted the next time you share. The app needs no access to your photos or storage.</p>
@@ -123,24 +143,24 @@
     <h3>6. Data we do not collect</h3>
     <ul>
       <li>No real name, email, phone number, contacts, location, photos, microphone or camera.</li>
-      <li>No ads and no Advertising ID.</li>
+      <li>No Advertising ID and no ads.</li>
       <li>We do not sell personal data or share it with third parties for advertising.</li>
     </ul>
 
     <h3>7. Permissions</h3>
     <table>
       <tr><th>Permission</th><th>Purpose</th></tr>
-      <tr><td>Internet, network state</td><td>Connect to the shared hall; show when you are offline</td></tr>
-      <tr><td>Post notifications</td><td>New-moon, full-moon and feast-day reminders — asked only when you turn reminders on</td></tr>
+      <tr><td>Internet, network state</td><td>Connect to the shared hall, the Dharma quiz; show when you are offline</td></tr>
+      <tr><td>Post notifications</td><td>New-moon, full-moon, feast-day and evening practice reminders — asked only when you turn reminders on</td></tr>
       <tr><td>Exact alarms, run at startup</td><td>Remind you at the time you chose and restore reminders after the phone restarts</td></tr>
       <tr><td>Keep awake (WAKE_LOCK)</td><td>Used by Firebase to send statistics and crash reports</td></tr>
-      <tr><td>Google Play billing (BILLING), install referrer</td><td>Supporting the developer; Google Play reports how the app was installed</td></tr>
+      <tr><td>Google Play billing (BILLING), install referrer</td><td>Buying Plus and supporting the developer; Google Play reports how the app was installed</td></tr>
     </table>
 
     <h3>8. Deleting your data</h3>
     <ul>
-      <li>In the app: <strong>Settings → Delete my data</strong>. The app deletes the data on your phone (journal, private prayers, settings), deletes your profile and last-action time on the server, then <strong>deletes the anonymous account</strong>. Old activity lines in the hall (tied to the deleted anonymous ID) expire after about 24 hours.</li>
-      <li>Uninstalling the app, or phone Settings → Apps → Chùa Online → Storage → Clear data, removes the data on your phone; what remains on the server is an anonymous ID no longer linked to you.</li>
+      <li>In the app: <strong>Settings → Delete my data</strong>. The app deletes the data on your phone (journal, private prayers, settings), deletes your profile, last-action time and Dharma quiz points on the server, then <strong>deletes the anonymous account</strong>. Your leaderboard line (dharma name, picture, points) is then linked to no account; weekly and monthly boards refresh by themselves. Old activity lines in the hall (tied to the deleted anonymous ID) expire after about 24 hours.</li>
+      <li>Uninstalling the app, or phone Settings → Apps → Đi Chùa Online → Storage → Clear data, removes the data on your phone; what remains on the server is an anonymous ID no longer linked to you.</li>
       <li>For help with deletion, contact us (section 11).</li>
     </ul>
 
@@ -148,7 +168,7 @@
     <p>The app is meant for people aged 13 and over, is not directed at children and does not knowingly collect personal data from children.</p>
 
     <h3>10. Changes to this policy</h3>
-    <p>If a future version changes how data is handled (for example adds ads or a new feature that sends data to a server), we update this page before releasing that version and show the new effective date.</p>
+    <p>If a future version changes how data is handled (for example a new feature that sends data to a server), we update this page before releasing that version and show the new effective date.</p>
 
     <h3>11. Contact</h3>
     <p>Email: <a href="mailto:moonchun.support@gmail.com">moonchun.support@gmail.com</a></p>
