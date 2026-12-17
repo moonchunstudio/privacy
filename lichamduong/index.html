@@ -18,7 +18,7 @@
   <!-- ===================== TIẾNG VIỆT ===================== -->
   <section id="vi" lang="vi">
     <h2>Chính sách quyền riêng tư</h2>
-    <p class="muted">Có hiệu lực từ ngày 08/11/2026 · Cập nhật 08/12/2026 · Áp dụng cho phiên bản 1.1</p>
+    <p class="muted">Có hiệu lực từ ngày 08/11/2026 · Cập nhật 16/12/2026 · Áp dụng cho phiên bản 1.2</p>
 
     <p>Chính sách này giải thích ứng dụng <strong>Lịch Âm Dương</strong>, do Moonchun Studio phát triển, xử lý dữ liệu của bạn như thế nào. Tóm tắt: <strong>ứng dụng hoạt động hoàn toàn trên điện thoại, không cần mạng</strong>; không cần tài khoản, không hiển thị quảng cáo, chỉ gửi báo cáo sự cố và thống kê sử dụng ẩn danh.</p>
 
@@ -27,6 +27,7 @@
     <ul>
       <li>Sự kiện, ngày giỗ, sinh nhật bạn tự thêm và giờ nhắc của chúng.</li>
       <li>Cài đặt: giao diện, ngày đầu tuần, giờ nhắc, nhắc mùng 1 và rằm, thông báo dịp Tết, ảnh nền widget.</li>
+      <li>Lịch màn hình khoá: mẫu bạn chọn và ảnh nền bạn tự chọn (nếu có). App chỉ đọc đúng ảnh bạn chọn qua trình chọn ảnh của Android và vẽ hình nền ngay trên máy.</li>
     </ul>
     <p>Lịch âm, ngày lễ, ghi chú theo ngày và ca dao đều được tính hoặc đóng gói sẵn trong ứng dụng.</p>
 
@@ -48,7 +49,8 @@
     <table>
       <tr><th>Quyền</th><th>Mục đích</th></tr>
       <tr><td>Thông báo (<code>POST_NOTIFICATIONS</code>)</td><td>Nhắc sự kiện, mùng 1, rằm và dịp Tết. Bạn có thể tắt bất cứ lúc nào.</td></tr>
-      <tr><td>Chạy nền và khởi động lại (do thư viện WorkManager khai báo)</td><td>Giữ lịch nhắc sau khi khởi động lại máy</td></tr>
+      <tr><td>Đặt hình nền (<code>SET_WALLPAPER</code>)</td><td>Đặt tờ lịch làm hình nền khoá khi bạn bấm nút và đổi nó mỗi ngày nếu bạn bật</td></tr>
+      <tr><td>Chạy nền và khởi động lại (<code>RECEIVE_BOOT_COMPLETED</code>, WorkManager)</td><td>Giữ lịch nhắc và việc đổi tờ lịch sau khi khởi động lại máy</td></tr>
     </table>
 
     <h3>6. Xoá dữ liệu</h3>
@@ -81,7 +83,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <section id="en" lang="en">
     <h2>Privacy Policy</h2>
-    <p class="muted">Effective 8 November 2026 · Updated 8 December 2026 · Applies to version 1.1</p>
+    <p class="muted">Effective 8 November 2026 · Updated 16 December 2026 · Applies to version 1.2</p>
 
     <p>This policy explains how <strong>Lịch Âm Dương</strong> (Vietnamese lunar calendar), developed by Moonchun Studio, handles your data. In short: <strong>the app works entirely on your phone, offline</strong>; it needs no account, shows no ads and sends only anonymous crash reports and usage statistics.</p>
 
@@ -90,6 +92,7 @@
     <ul>
       <li>Events, anniversaries and birthdays you add, and their reminder times.</li>
       <li>Settings: theme, first day of the week, reminder time, new-moon and full-moon reminders, Tết notifications, widget artwork.</li>
+      <li>Lock screen calendar: the style you choose and the background photo you pick, if any. The app reads only the photo you select in the Android photo picker and draws the wallpaper on your device.</li>
     </ul>
     <p>Lunar dates, holidays, daily notes and sayings are computed or bundled inside the app.</p>
 
@@ -111,7 +114,8 @@
     <table>
       <tr><th>Permission</th><th>Purpose</th></tr>
       <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Event, new-moon, full-moon and Tết reminders. You can turn them off at any time.</td></tr>
-      <tr><td>Background work and boot (declared by the WorkManager library)</td><td>Keep reminders scheduled after the phone restarts</td></tr>
+      <tr><td>Wallpaper (<code>SET_WALLPAPER</code>)</td><td>Set the calendar as your lock wallpaper when you tap the button, and update it daily if you keep that on</td></tr>
+      <tr><td>Background work and boot (<code>RECEIVE_BOOT_COMPLETED</code>, WorkManager)</td><td>Keep reminders and the daily calendar update running after the phone restarts</td></tr>
     </table>
 
     <h3>6. Deleting your data</h3>
